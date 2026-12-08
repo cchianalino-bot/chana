@@ -285,3 +285,7 @@ strong.aviso { color: var(--aviso); }
 @media (max-width: 640px) {
   .resumen-plazo { grid-template-columns: 1fr 1fr; }
 }
+
+/* Movimientos: quién cargó cada uno */
+.lista-movimientos small.cargado { font-size: .78rem; opacity: .85; }
+.conteo { margin: -.4rem 0 .6rem; font-size: .88rem; }
